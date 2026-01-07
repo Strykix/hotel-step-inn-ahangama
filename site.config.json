@@ -1,0 +1,201 @@
+{
+  "hotelName": "Step Inn Ahangama",
+  "slug": "step-inn-ahangama",
+  "template": "tropical",
+  "data": {
+    "name": "Step Inn Ahangama",
+    "zone": "Ahangama",
+    "phone": "076 435 7008",
+    "booking_url": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Sri+Lanka",
+    "booking_search": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Sri+Lanka",
+    "instagram": "",
+    "google_maps_url": "https://maps.google.com/?cid=12823431602161895783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "rating": 5,
+    "reviews_count": 15,
+    "address": "Step Inn , 15/36, Pathmashhanta Mawatha, Mahavihara, Mawatha, Ahangama 80650, Sri Lanka"
+  },
+  "options": {
+    "static": true,
+    "skipPhotos": false,
+    "deploy": false
+  },
+  "content": {
+    "siteSettings": {
+      "name": "Step Inn Ahangama",
+      "tagline": "Your escape in Ahangama, Sri Lanka",
+      "contact": {
+        "phone": "076 435 7008",
+        "whatsapp": "0764357008",
+        "email": "info@step-inn-ahangama.com",
+        "address": "Step Inn , 15/36, Pathmashhanta Mawatha, Mahavihara, Mawatha, Ahangama 80650, Sri Lanka"
+      },
+      "booking": {
+        "url": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Ahangama+Sri+Lanka",
+        "buttonText": "Book Now"
+      },
+      "social": {
+        "instagram": "",
+        "googleMaps": "https://maps.google.com/?cid=12823431602161895783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      },
+      "seo": {
+        "title": "Step Inn Ahangama | Beachfront Hotel in Ahangama, Sri Lanka",
+        "description": "Experience paradise at Step Inn Ahangama. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+      },
+      "mainImage": "/images/hotel/photo-01.jpg"
+    },
+    "homepage": {
+      "hero": {
+        "title": "Welcome to Step Inn Ahangama",
+        "subtitle": "Your beachfront escape in Ahangama",
+        "ctaText": "Book Your Stay",
+        "ctaUrl": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Ahangama+Sri+Lanka",
+        "backgroundImage": "/images/hotel/photo-01.jpg"
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Nestled along the beautiful coast of Ahangama, Step Inn Ahangama offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+        "image": "/images/hotel/photo-02.jpg"
+      },
+      "features": [
+        {
+          "title": "Beachfront Location",
+          "description": "Steps away from pristine sandy beaches",
+          "icon": "location"
+        },
+        {
+          "title": "Local Experience",
+          "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+          "icon": "culture"
+        },
+        {
+          "title": "Surf Paradise",
+          "description": "Access to world-renowned surf breaks",
+          "icon": "surf"
+        }
+      ],
+      "gallery": {
+        "title": "Gallery",
+        "subtitle": "Discover our paradise",
+        "images": [
+          {
+            "src": "/images/hotel/photo-01.jpg",
+            "alt": "Step Inn Ahangama - Photo 1",
+            "caption": "Step Inn Ahangama"
+          },
+          {
+            "src": "/images/hotel/photo-02.jpg",
+            "alt": "Step Inn Ahangama - Photo 2",
+            "caption": "Step Inn Ahangama - Vue 2"
+          },
+          {
+            "src": "/images/hotel/photo-03.jpg",
+            "alt": "Step Inn Ahangama - Photo 3",
+            "caption": "Step Inn Ahangama - Vue 3"
+          },
+          {
+            "src": "/images/hotel/photo-04.jpg",
+            "alt": "Step Inn Ahangama - Photo 4",
+            "caption": "Step Inn Ahangama - Vue 4"
+          },
+          {
+            "src": "/images/hotel/photo-05.jpg",
+            "alt": "Step Inn Ahangama - Photo 5",
+            "caption": "Step Inn Ahangama - Vue 5"
+          },
+          {
+            "src": "/images/hotel/photo-06.jpg",
+            "alt": "Step Inn Ahangama - Photo 6",
+            "caption": "Step Inn Ahangama - Vue 6"
+          },
+          {
+            "src": "/images/hotel/photo-07.jpg",
+            "alt": "Step Inn Ahangama - Photo 7",
+            "caption": "Step Inn Ahangama - Vue 7"
+          },
+          {
+            "src": "/images/hotel/photo-08.jpg",
+            "alt": "Step Inn Ahangama - Photo 8",
+            "caption": "Step Inn Ahangama - Vue 8"
+          },
+          {
+            "src": "/images/hotel/photo-09.jpg",
+            "alt": "Step Inn Ahangama - Photo 9",
+            "caption": "Step Inn Ahangama - Vue 9"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready for Paradise?",
+        "description": "Book your stay at Step Inn Ahangama and discover the magic of Ahangama.",
+        "buttonText": "Check Availability",
+        "buttonUrl": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Ahangama+Sri+Lanka",
+        "backgroundImage": "/images/hotel/photo-09.jpg"
+      }
+    },
+    "footer": {
+      "copyright": "2026 Step Inn Ahangama. All rights reserved.",
+      "address": "Step Inn , 15/36, Pathmashhanta Mawatha, Mahavihara, Mawatha, Ahangama 80650, Sri Lanka",
+      "phone": "076 435 7008"
+    },
+    "gallery": [
+      {
+        "src": "/images/hotel/photo-01.jpg",
+        "alt": "Step Inn Ahangama - Photo 1",
+        "caption": "Step Inn Ahangama"
+      },
+      {
+        "src": "/images/hotel/photo-02.jpg",
+        "alt": "Step Inn Ahangama - Photo 2",
+        "caption": "Step Inn Ahangama - Vue 2"
+      },
+      {
+        "src": "/images/hotel/photo-03.jpg",
+        "alt": "Step Inn Ahangama - Photo 3",
+        "caption": "Step Inn Ahangama - Vue 3"
+      },
+      {
+        "src": "/images/hotel/photo-04.jpg",
+        "alt": "Step Inn Ahangama - Photo 4",
+        "caption": "Step Inn Ahangama - Vue 4"
+      },
+      {
+        "src": "/images/hotel/photo-05.jpg",
+        "alt": "Step Inn Ahangama - Photo 5",
+        "caption": "Step Inn Ahangama - Vue 5"
+      },
+      {
+        "src": "/images/hotel/photo-06.jpg",
+        "alt": "Step Inn Ahangama - Photo 6",
+        "caption": "Step Inn Ahangama - Vue 6"
+      },
+      {
+        "src": "/images/hotel/photo-07.jpg",
+        "alt": "Step Inn Ahangama - Photo 7",
+        "caption": "Step Inn Ahangama - Vue 7"
+      },
+      {
+        "src": "/images/hotel/photo-08.jpg",
+        "alt": "Step Inn Ahangama - Photo 8",
+        "caption": "Step Inn Ahangama - Vue 8"
+      },
+      {
+        "src": "/images/hotel/photo-09.jpg",
+        "alt": "Step Inn Ahangama - Photo 9",
+        "caption": "Step Inn Ahangama - Vue 9"
+      }
+    ]
+  },
+  "bookingUrl": "https://www.booking.com/searchresults.html?ss=Step+Inn+Ahangama+Ahangama+Sri+Lanka",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.jpg",
+    "photo-05.jpg",
+    "photo-06.jpg",
+    "photo-07.jpg",
+    "photo-08.jpg",
+    "photo-09.jpg"
+  ],
+  "generatedAt": "2026-01-07T01:10:48.212Z"
+}
